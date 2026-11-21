@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="848" viewBox="0 0 560 848">
+<title>Loan default prediction workflow</title>
+<desc>Raw Data; Data Cleaning; Exploratory Data Analysis; Feature Selection; Data Splitting; Data Preprocessing; Model Training and Tuning; Ensemble Comparison; Model Evaluation</desc>
+<rect width="560" height="848" fill="white"/>
+<rect x="28" y="16" width="504" height="64" fill="white" stroke="black" stroke-width="1.8"/>
+<text x="280.0" y="48.0" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman, Times, serif" font-size="26" font-weight="normal" fill="black">Raw Data</text>
+<path d="M 280.0 81 V 98" stroke="black" stroke-width="1.8" fill="none"/>
+<path d="M 280.0 106 L 274.0 96 L 286.0 96 Z" fill="black"/>
+<rect x="28" y="110" width="504" height="64" fill="white" stroke="black" stroke-width="1.8"/>
+<text x="280.0" y="142.0" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman, Times, serif" font-size="26" font-weight="normal" fill="black">Data Cleaning</text>
+<path d="M 280.0 175 V 192" stroke="black" stroke-width="1.8" fill="none"/>
+<path d="M 280.0 200 L 274.0 190 L 286.0 190 Z" fill="black"/>
+<rect x="28" y="204" width="504" height="64" fill="white" stroke="black" stroke-width="1.8"/>
+<text x="280.0" y="236.0" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman, Times, serif" font-size="26" font-weight="normal" fill="black">Exploratory Data Analysis</text>
+<path d="M 280.0 269 V 286" stroke="black" stroke-width="1.8" fill="none"/>
+<path d="M 280.0 294 L 274.0 284 L 286.0 284 Z" fill="black"/>
+<rect x="28" y="298" width="504" height="64" fill="white" stroke="black" stroke-width="1.8"/>
+<text x="280.0" y="330.0" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman, Times, serif" font-size="26" font-weight="normal" fill="black">Feature Selection</text>
+<path d="M 280.0 363 V 380" stroke="black" stroke-width="1.8" fill="none"/>
+<path d="M 280.0 388 L 274.0 378 L 286.0 378 Z" fill="black"/>
+<rect x="28" y="392" width="504" height="64" fill="white" stroke="black" stroke-width="1.8"/>
+<text x="280.0" y="424.0" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman, Times, serif" font-size="26" font-weight="normal" fill="black">Data Splitting (80:20)</text>
+<path d="M 280.0 457 V 474" stroke="black" stroke-width="1.8" fill="none"/>
+<path d="M 280.0 482 L 274.0 472 L 286.0 472 Z" fill="black"/>
+<rect x="28" y="486" width="504" height="64" fill="white" stroke="black" stroke-width="1.8"/>
+<text x="280.0" y="518.0" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman, Times, serif" font-size="26" font-weight="normal" fill="black">Data Preprocessing</text>
+<path d="M 280.0 551 V 568" stroke="black" stroke-width="1.8" fill="none"/>
+<path d="M 280.0 576 L 274.0 566 L 286.0 566 Z" fill="black"/>
+<rect x="28" y="580" width="504" height="64" fill="white" stroke="black" stroke-width="1.8"/>
+<text x="280.0" y="612.0" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman, Times, serif" font-size="26" font-weight="normal" fill="black">Model Training and Tuning</text>
+<path d="M 280.0 645 V 662" stroke="black" stroke-width="1.8" fill="none"/>
+<path d="M 280.0 670 L 274.0 660 L 286.0 660 Z" fill="black"/>
+<rect x="28" y="674" width="504" height="64" fill="white" stroke="black" stroke-width="1.8"/>
+<text x="280.0" y="706.0" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman, Times, serif" font-size="26" font-weight="normal" fill="black">Ensemble Comparison</text>
+<path d="M 280.0 739 V 756" stroke="black" stroke-width="1.8" fill="none"/>
+<path d="M 280.0 764 L 274.0 754 L 286.0 754 Z" fill="black"/>
+<rect x="28" y="768" width="504" height="64" fill="white" stroke="black" stroke-width="1.8"/>
+<text x="280.0" y="800.0" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman, Times, serif" font-size="26" font-weight="normal" fill="black">Model Evaluation</text>
+</svg>

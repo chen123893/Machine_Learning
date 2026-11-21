@@ -1,0 +1,52 @@
+{
+  "development_selected_schedule": "Current",
+  "schedule_settings": {
+    "max_iter": 60,
+    "n_iter_no_change": 8,
+    "early_stopping": false
+  },
+  "shared_settings": {
+    "activation": "relu",
+    "solver": "adam",
+    "learning_rate_init": 0.002,
+    "batch_size": 512,
+    "tol": 0.0005,
+    "random_state": 42,
+    "validation_fraction": 0.1
+  },
+  "architecture_by_mean_inner_ap": {
+    "balanced": false,
+    "model__alpha": 0.01,
+    "model__hidden_layer_sizes": [
+      32,
+      16,
+      8
+    ]
+  },
+  "grid": {
+    "model__hidden_layer_sizes": [
+      [
+        32,
+        16,
+        8
+      ],
+      [
+        64,
+        32,
+        16
+      ]
+    ],
+    "model__alpha": [
+      0.0001,
+      0.01
+    ],
+    "balanced": [
+      false,
+      true
+    ]
+  },
+  "outer_folds": 3,
+  "inner_folds": 2,
+  "ranking_metric": "average_precision",
+  "scope": "Development experiment. MLP is separate from the frozen Notebook 07 candidates."
+}

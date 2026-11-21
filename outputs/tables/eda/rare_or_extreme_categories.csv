@@ -1,0 +1,11 @@
+feature,category,count,default_rate_pct
+age,nan,200,100.0
+construction_type,mh,33,100.0
+credit_type,EQUI,15298,99.993
+loan_purpose,nan,134,26.119
+neg_amortization,nan,121,26.446
+secured_by,land,33,100.0
+security_type,Indirect,33,100.0
+submission_of_application,nan,200,100.0
+total_units,3U,393,38.422
+total_units,4U,320,29.688

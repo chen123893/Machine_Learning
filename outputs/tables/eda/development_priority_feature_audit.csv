@@ -1,0 +1,11 @@
+feature,group,rows,defaults,default_rate,rate_ci_low,rate_ci_high,other_default_rate,prediction_time_check
+neg_amortization,Missing,96,24,0.25,0.17413968368934077,0.3450981102394971,0.24644059239313362,Verify that this is the proposed loan structure recorded before scoring.
+neg_amortization,neg_amm,12152,5412,0.44535878867676104,0.4365408338119154,0.45421127870133576,0.2238069373688942,Verify that this is the proposed loan structure recorded before scoring.
+neg_amortization,not_neg,106688,23875,0.22378336832633472,0.22129244253097266,0.2262941845800797,0.4438275636838668,Verify that this is the proposed loan structure recorded before scoring.
+lump_sum_payment,lpsm,2656,2038,0.7673192771084337,0.7508706727574903,0.7829957331859645,0.23454592363261093,Check whether the code refers to a proposed term or a later payment.
+lump_sum_payment,not_lpsm,116280,27273,0.23454592363261093,0.23211932416821526,0.23699006174881512,0.7673192771084337,Check whether the code refers to a proposed term or a later payment.
+co_applicant_credit_type,CIB,59619,11019,0.18482363005082272,0.18172823747298325,0.18795963582376637,0.30837702513613297,Confirm the credit enquiry precedes scoring and verify the source codes.
+co_applicant_credit_type,EXP,59317,18292,0.30837702513613297,0.30467303308096755,0.3121058351725993,0.18482363005082272,Confirm the credit enquiry precedes scoring and verify the source codes.
+construction_type,mh,23,23,1.0,0.8568833815495732,1.0,0.2462977134543742,Confirm the meaning and timing of the rare manufactured-housing category.
+secured_by,land,23,23,1.0,0.8568833815495732,1.0,0.2462977134543742,Verify the land-security category and whether it is known at intake.
+security_type,Indirect,23,23,1.0,0.8568833815495732,1.0,0.2462977134543742,The source spelling was corrected. Verify when the security designation is recorded.

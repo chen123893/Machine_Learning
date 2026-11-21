@@ -1,0 +1,10 @@
+metric,value
+observations,148670.0
+attributes,34.0
+numeric_attributes,13.0
+categorical_attributes,21.0
+exact_duplicates,0.0
+unique_ids,148670.0
+default_cases,36639.0
+non_default_cases,112031.0
+default_rate_pct,24.645

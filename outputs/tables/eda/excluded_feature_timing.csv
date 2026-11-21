@@ -1,0 +1,12 @@
+feature,reason
+id,Application identifier.
+year,Single recorded year; no time variation in this dataset.
+rate_of_interest,Pricing field with outcome-linked missingness.
+interest_rate_spread,Pricing field with outcome-linked missingness.
+upfront_charges,Pricing field with outcome-linked missingness.
+approv_in_adv,Approval timing is unverified.
+property_value,Valuation availability and missingness require verification.
+ltv,Depends on the valuation; missingness is outcome-linked.
+dtir1,Availability of the recorded underwriting ratio is unverified.
+submission_of_application,Workflow field with outcome-linked missingness.
+credit_type,The EQUI category has a near-deterministic association with default.

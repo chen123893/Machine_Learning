@@ -1,0 +1,11 @@
+feature,iqr_lower_bound,iqr_upper_bound,flagged_count,flagged_pct_of_non_missing,observed_min,observed_max
+term,360.0,360.0,21593,18.16,96.0,360.0
+income,-3480.0,15720.0,5237,4.693,0.0,578580.0
+property_value,-272000.0,1168000.0,4235,3.96,8000.0,16508000.0
+upfront_charges,-5780.763,11156.458,2278,2.612,0.0,60000.0
+dtir1,10.0,66.0,1592,1.597,5.0,61.0
+ltv,21.911,124.748,1518,1.42,2.073,7831.25
+loan_amount,-163500.0,796500.0,1523,1.281,16500.0,3346500.0
+rate_of_interest,2.5,5.5,686,0.764,0.0,8.0
+interest_rate_spread,-0.975,1.825,355,0.396,-3.638,3.357
+credit_score,300.0,1100.0,0,0.0,500.0,900.0

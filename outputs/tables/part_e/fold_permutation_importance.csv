@@ -1,0 +1,199 @@
+model,feature,fold,mean_ap_drop,validation_rows
+Logistic Regression,loan_limit,1,0.004985558934259264,2000
+Logistic Regression,gender,1,0.08877669139176825,2000
+Logistic Regression,loan_type,1,-0.0014036534992470928,2000
+Logistic Regression,loan_purpose,1,0.0017728186708782696,2000
+Logistic Regression,credit_worthiness,1,0.0008015118948839032,2000
+Logistic Regression,open_credit,1,0.0007318832475607199,2000
+Logistic Regression,business_or_commercial,1,-0.00121362476761618,2000
+Logistic Regression,loan_amount,1,0.00047324610837225684,2000
+Logistic Regression,term,1,0.002396845277389407,2000
+Logistic Regression,neg_amortization,1,0.0413874290892449,2000
+Logistic Regression,interest_only,1,-0.00012535048339005575,2000
+Logistic Regression,lump_sum_payment,1,0.09140241936364228,2000
+Logistic Regression,construction_type,1,0.0,2000
+Logistic Regression,occupancy_type,1,0.00820886495315872,2000
+Logistic Regression,secured_by,1,0.0,2000
+Logistic Regression,total_units,1,0.002535119395046174,2000
+Logistic Regression,income,1,0.021726844861507,2000
+Logistic Regression,credit_score,1,-0.0006694718617545522,2000
+Logistic Regression,co_applicant_credit_type,1,0.1464299786727851,2000
+Logistic Regression,age,1,0.0004706793354034196,2000
+Logistic Regression,region,1,0.00043654029882063866,2000
+Logistic Regression,security_type,1,0.0,2000
+CatBoost,loan_limit,1,0.018574403756570563,2000
+CatBoost,gender,1,0.08916855699026072,2000
+CatBoost,loan_type,1,0.014932880873528101,2000
+CatBoost,loan_purpose,1,0.02306912994168364,2000
+CatBoost,credit_worthiness,1,0.017119230782312627,2000
+CatBoost,open_credit,1,-0.00012859556134373987,2000
+CatBoost,business_or_commercial,1,0.002131647083974064,2000
+CatBoost,loan_amount,1,0.07859644270776822,2000
+CatBoost,term,1,0.006278957061709556,2000
+CatBoost,neg_amortization,1,0.06802373798558581,2000
+CatBoost,interest_only,1,0.014438606793999739,2000
+CatBoost,lump_sum_payment,1,0.05765111630270044,2000
+CatBoost,construction_type,1,0.0,2000
+CatBoost,occupancy_type,1,0.016021076504692127,2000
+CatBoost,secured_by,1,0.0,2000
+CatBoost,total_units,1,0.001907899385121185,2000
+CatBoost,income,1,0.22045338857256133,2000
+CatBoost,credit_score,1,0.001060799864896711,2000
+CatBoost,co_applicant_credit_type,1,0.16567194112825387,2000
+CatBoost,age,1,0.009615839103047308,2000
+CatBoost,region,1,0.0025973383810117268,2000
+CatBoost,security_type,1,0.0,2000
+XGBoost,loan_limit,1,0.01555937115552053,2000
+XGBoost,gender,1,0.08832329882265984,2000
+XGBoost,loan_type,1,0.016059491918712143,2000
+XGBoost,loan_purpose,1,0.02000563006091464,2000
+XGBoost,credit_worthiness,1,0.014944359712666203,2000
+XGBoost,open_credit,1,0.005080939564487815,2000
+XGBoost,business_or_commercial,1,0.0,2000
+XGBoost,loan_amount,1,0.07759345888793816,2000
+XGBoost,term,1,0.002932842992338499,2000
+XGBoost,neg_amortization,1,0.05724796211294614,2000
+XGBoost,interest_only,1,0.002473342267613421,2000
+XGBoost,lump_sum_payment,1,0.0647005193779927,2000
+XGBoost,construction_type,1,0.0,2000
+XGBoost,occupancy_type,1,0.010486668895048382,2000
+XGBoost,secured_by,1,0.0,2000
+XGBoost,total_units,1,0.001953153106528179,2000
+XGBoost,income,1,0.21067416194265895,2000
+XGBoost,credit_score,1,0.00039511119093530816,2000
+XGBoost,co_applicant_credit_type,1,0.16412812052129508,2000
+XGBoost,age,1,0.003773780862658893,2000
+XGBoost,region,1,0.0014566502138452602,2000
+XGBoost,security_type,1,0.0,2000
+Logistic Regression,loan_limit,2,0.017725865854816242,2000
+Logistic Regression,gender,2,0.08086273531294846,2000
+Logistic Regression,loan_type,2,0.0003924343366961125,2000
+Logistic Regression,loan_purpose,2,0.0022177855537842315,2000
+Logistic Regression,credit_worthiness,2,0.0058438888559830815,2000
+Logistic Regression,open_credit,2,-4.468388968204007e-05,2000
+Logistic Regression,business_or_commercial,2,0.0008581173564298217,2000
+Logistic Regression,loan_amount,2,-0.0007733774272926283,2000
+Logistic Regression,term,2,0.0002606699091834974,2000
+Logistic Regression,neg_amortization,2,0.04250992340287749,2000
+Logistic Regression,interest_only,2,0.001680054303281775,2000
+Logistic Regression,lump_sum_payment,2,0.07342803221133892,2000
+Logistic Regression,construction_type,2,0.0,2000
+Logistic Regression,occupancy_type,2,0.005217255887343379,2000
+Logistic Regression,secured_by,2,0.0,2000
+Logistic Regression,total_units,2,-0.0016651170819983092,2000
+Logistic Regression,income,2,0.032667866653552036,2000
+Logistic Regression,credit_score,2,-5.700484037551856e-05,2000
+Logistic Regression,co_applicant_credit_type,2,0.1493346301819001,2000
+Logistic Regression,age,2,0.003966509740215877,2000
+Logistic Regression,region,2,0.0021842682218676432,2000
+Logistic Regression,security_type,2,0.0,2000
+CatBoost,loan_limit,2,0.03149961449363481,2000
+CatBoost,gender,2,0.08746517799691722,2000
+CatBoost,loan_type,2,0.013863976417402077,2000
+CatBoost,loan_purpose,2,0.032329076846009684,2000
+CatBoost,credit_worthiness,2,0.02863738761639134,2000
+CatBoost,open_credit,2,6.286934569203299e-06,2000
+CatBoost,business_or_commercial,2,0.001621269501784132,2000
+CatBoost,loan_amount,2,0.10201272408023525,2000
+CatBoost,term,2,0.0024117816094432567,2000
+CatBoost,neg_amortization,2,0.07707441000581428,2000
+CatBoost,interest_only,2,0.0035165519832789003,2000
+CatBoost,lump_sum_payment,2,0.038153510045849624,2000
+CatBoost,construction_type,2,0.0,2000
+CatBoost,occupancy_type,2,0.007157332975778548,2000
+CatBoost,secured_by,2,0.0,2000
+CatBoost,total_units,2,0.00014935085981867177,2000
+CatBoost,income,2,0.24837563580715816,2000
+CatBoost,credit_score,2,-0.002706428135751985,2000
+CatBoost,co_applicant_credit_type,2,0.16310216995675805,2000
+CatBoost,age,2,0.0032179986325533427,2000
+CatBoost,region,2,0.003313919780946454,2000
+CatBoost,security_type,2,0.0,2000
+XGBoost,loan_limit,2,0.028446297339344933,2000
+XGBoost,gender,2,0.08111625219256935,2000
+XGBoost,loan_type,2,0.01257405453991045,2000
+XGBoost,loan_purpose,2,0.014451290093627963,2000
+XGBoost,credit_worthiness,2,0.02481243549810841,2000
+XGBoost,open_credit,2,-2.9604791132638772e-06,2000
+XGBoost,business_or_commercial,2,0.0,2000
+XGBoost,loan_amount,2,0.07267698011358155,2000
+XGBoost,term,2,0.00410664637460804,2000
+XGBoost,neg_amortization,2,0.06968090656965202,2000
+XGBoost,interest_only,2,0.0029926204297880212,2000
+XGBoost,lump_sum_payment,2,0.04195340386817814,2000
+XGBoost,construction_type,2,0.0,2000
+XGBoost,occupancy_type,2,0.004247498311167701,2000
+XGBoost,secured_by,2,0.0,2000
+XGBoost,total_units,2,-0.00027345265121969664,2000
+XGBoost,income,2,0.22858889409593566,2000
+XGBoost,credit_score,2,-0.0021417160924071346,2000
+XGBoost,co_applicant_credit_type,2,0.15954345316780297,2000
+XGBoost,age,2,0.0026847472616912857,2000
+XGBoost,region,2,0.003890421255050569,2000
+XGBoost,security_type,2,0.0,2000
+Logistic Regression,loan_limit,3,0.013605042532574255,2000
+Logistic Regression,gender,3,0.0775936807094022,2000
+Logistic Regression,loan_type,3,0.0041292337266268615,2000
+Logistic Regression,loan_purpose,3,0.0006703594548341796,2000
+Logistic Regression,credit_worthiness,3,0.0029310592406921097,2000
+Logistic Regression,open_credit,3,0.0012870599915850711,2000
+Logistic Regression,business_or_commercial,3,0.0035591979869785497,2000
+Logistic Regression,loan_amount,3,0.0016041825414911763,2000
+Logistic Regression,term,3,0.001024154571154882,2000
+Logistic Regression,neg_amortization,3,0.04101836653823417,2000
+Logistic Regression,interest_only,3,0.001234391335278029,2000
+Logistic Regression,lump_sum_payment,3,0.10846046400947897,2000
+Logistic Regression,construction_type,3,0.0,2000
+Logistic Regression,occupancy_type,3,0.01018353487888459,2000
+Logistic Regression,secured_by,3,0.0,2000
+Logistic Regression,total_units,3,0.001132897051651538,2000
+Logistic Regression,income,3,0.012044664314419048,2000
+Logistic Regression,credit_score,3,0.00037879987485735694,2000
+Logistic Regression,co_applicant_credit_type,3,0.12717359389709645,2000
+Logistic Regression,age,3,-0.0003341295530222184,2000
+Logistic Regression,region,3,0.004474109981666437,2000
+Logistic Regression,security_type,3,0.0,2000
+CatBoost,loan_limit,3,0.025897671750209628,2000
+CatBoost,gender,3,0.07626207901286791,2000
+CatBoost,loan_type,3,0.009722239758967096,2000
+CatBoost,loan_purpose,3,0.027483901461609245,2000
+CatBoost,credit_worthiness,3,0.02479961186083964,2000
+CatBoost,open_credit,3,-9.822143738402733e-05,2000
+CatBoost,business_or_commercial,3,0.0026784621808552864,2000
+CatBoost,loan_amount,3,0.11232547464513737,2000
+CatBoost,term,3,0.0057895402141714776,2000
+CatBoost,neg_amortization,3,0.06360225011372966,2000
+CatBoost,interest_only,3,0.003512204824224504,2000
+CatBoost,lump_sum_payment,3,0.07098299337334084,2000
+CatBoost,construction_type,3,0.0,2000
+CatBoost,occupancy_type,3,0.01338358829406013,2000
+CatBoost,secured_by,3,0.0,2000
+CatBoost,total_units,3,1.3688139914240042e-05,2000
+CatBoost,income,3,0.16962607804249416,2000
+CatBoost,credit_score,3,-0.0004902642668882887,2000
+CatBoost,co_applicant_credit_type,3,0.1371533362049889,2000
+CatBoost,age,3,0.006903679456864505,2000
+CatBoost,region,3,0.005597399913775836,2000
+CatBoost,security_type,3,0.0,2000
+XGBoost,loan_limit,3,0.023111341853369122,2000
+XGBoost,gender,3,0.07035819075475507,2000
+XGBoost,loan_type,3,0.017938586431897458,2000
+XGBoost,loan_purpose,3,0.012517359876080972,2000
+XGBoost,credit_worthiness,3,0.02127433677923592,2000
+XGBoost,open_credit,3,4.495474811342751e-05,2000
+XGBoost,business_or_commercial,3,0.0,2000
+XGBoost,loan_amount,3,0.10473415285077341,2000
+XGBoost,term,3,0.00685792239407923,2000
+XGBoost,neg_amortization,3,0.05826095627314922,2000
+XGBoost,interest_only,3,0.0013660543136522947,2000
+XGBoost,lump_sum_payment,3,0.07565510306571327,2000
+XGBoost,construction_type,3,0.0,2000
+XGBoost,occupancy_type,3,0.009475944653118998,2000
+XGBoost,secured_by,3,0.0,2000
+XGBoost,total_units,3,-2.640178837146993e-05,2000
+XGBoost,income,3,0.15436980678719933,2000
+XGBoost,credit_score,3,-0.0014969075368569766,2000
+XGBoost,co_applicant_credit_type,3,0.13480783001210567,2000
+XGBoost,age,3,0.003844150180379202,2000
+XGBoost,region,3,0.006124386027600422,2000
+XGBoost,security_type,3,0.0,2000

@@ -1,0 +1,31 @@
+{
+  "dataset_unchanged": true,
+  "feature_selection_and_preprocessing_unchanged": true,
+  "notebook_cell_numbers_preserved": true,
+  "unchanged_lr_xgb_scores_reproduced": true,
+  "notebook_execution_counts": {
+    "04_base_model_training.ipynb": 7,
+    "05_hyperparameter_optimisation.ipynb": 5,
+    "06_ensemble_learning.ipynb": 5,
+    "07_final_evaluation.ipynb": 8
+  },
+  "original_split": [
+    118936,
+    29734
+  ],
+  "ensemble_members": [
+    "CatBoost",
+    "XGBoost"
+  ],
+  "final_model": "Weighted soft voting",
+  "full_development_voting_weights": {
+    "CatBoost": 0.6384095888221049,
+    "XGBoost": 0.3615904111778951
+  },
+  "holdout_confusion_totals_checked": true,
+  "optuna_weight_search_training_only": true,
+  "stacking_meta_model_training_uses_oof": true,
+  "supplementary_mlp_training_unchanged": true,
+  "supplementary_mlp_comparison_requires_rerun": true,
+  "original_implementation_archived_on_install": true
+}

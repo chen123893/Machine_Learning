@@ -1,0 +1,35 @@
+feature,description,dtype,analytical_role
+id,Unique loan application identifier; excluded from modelling.,int64,identifier
+year,Calendar year of the application record.,int64,constant / exclude
+loan_limit,Whether the loan conforms to the applicable loan limit.,object,candidate predictor
+gender,"Original gender category, represented by nominal one-hot inputs.",object,candidate predictor
+approv_in_adv,Whether approval was obtained in advance.,object,audit only / excluded from model
+loan_type,Source-coded loan product type.,object,candidate predictor
+loan_purpose,Source-coded purpose of the loan.,object,candidate predictor
+credit_worthiness,Source-coded credit-worthiness category.,object,candidate predictor
+open_credit,Whether the application is an open-credit transaction.,object,candidate predictor
+business_or_commercial,Whether the loan is business/commercial rather than personal.,object,candidate predictor
+loan_amount,Requested or originated loan principal amount.,int64,candidate predictor
+rate_of_interest,Recorded annual interest rate; availability timing requires verification.,float64,audit only / excluded from model
+interest_rate_spread,Difference between the loan rate and a benchmark; leakage-risk field.,float64,audit only / excluded from model
+upfront_charges,Recorded upfront fees or charges; availability timing requires verification.,float64,audit only / excluded from model
+term,Loan term in months.,float64,candidate predictor
+neg_amortization,Whether the loan permits negative amortisation.,object,candidate predictor
+interest_only,Whether the loan has an interest-only feature.,object,candidate predictor
+lump_sum_payment,Whether the loan contains a lump-sum or balloon payment feature.,object,candidate predictor
+property_value,Recorded value of the secured property.,float64,audit only / excluded from model
+construction_type,Construction type of the secured property.,object,candidate predictor
+occupancy_type,Intended occupancy category.,object,candidate predictor
+secured_by,Asset category securing the loan.,object,candidate predictor
+total_units,"Number of property units, supplied as ordered labels (1U-4U).",object,candidate predictor
+income,Recorded applicant income in the source dataset's units.,float64,candidate predictor
+credit_type,Credit bureau/reporting source category; leakage risk requires investigation.,object,audit only / excluded from model
+credit_score,Applicant credit score.,int64,candidate predictor
+co_applicant_credit_type,Co-applicant credit bureau/reporting source category.,object,candidate predictor
+age,Ordered age band; missing entries use the training-fold mode.,object,candidate predictor
+submission_of_application,Application submission channel/status category.,object,audit only / excluded from model
+ltv,Loan-to-value ratio as a percentage.,float64,audit only / excluded from model
+region,Geographic region category.,object,candidate predictor
+security_type,Direct or indirect security type.,object,candidate predictor
+status,Binary target: 1 denotes default and 0 denotes non-default in this project.,int64,target
+dtir1,Debt-to-income ratio measure as supplied by the source dataset.,float64,audit only / excluded from model

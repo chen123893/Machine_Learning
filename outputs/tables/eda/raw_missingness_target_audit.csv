@@ -1,0 +1,15 @@
+feature,missing_count,missing_pct,default_rate_when_present_pct,default_rate_when_missing_pct,absolute_rate_gap_pp,perfect_separation_warning
+interest_rate_spread,36639,24.645,0.0,100.0,100.0,True
+rate_of_interest,36439,24.51,0.178,100.0,99.822,True
+upfront_charges,39642,26.664,0.14,92.039,91.898,False
+property_value,15098,10.155,16.128,99.987,83.858,False
+ltv,15098,10.155,16.128,99.987,83.858,False
+age,200,0.135,24.543,100.0,75.457,True
+submission_of_application,200,0.135,24.543,100.0,75.457,True
+dtir1,24121,16.225,16.322,67.617,51.295,False
+term,41,0.028,24.641,36.585,11.944,False
+income,9150,6.155,25.373,13.541,11.832,False
+approv_in_adv,908,0.611,24.633,26.542,1.909,False
+neg_amortization,121,0.081,24.643,26.446,1.803,False
+loan_limit,3344,2.249,24.605,26.346,1.74,False
+loan_purpose,134,0.09,24.643,26.119,1.476,False

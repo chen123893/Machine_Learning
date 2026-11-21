@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1326" viewBox="0 0 900 1326">
+<title>Loan default prediction workflow</title>
+<desc>Cleaning and exploratory analysis precede preprocessing. Preprocessing, tuning and threshold selection use training or development data. Fitted pipelines are then evaluated on the reserved data.</desc>
+<rect width="900" height="1326" fill="white"/>
+<rect x="26" y="16" width="848" height="91" fill="white" stroke="black" stroke-width="1.8"/>
+<text x="450.0" y="44" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman, Times, serif" font-size="26" font-weight="bold" fill="black">Raw data</text>
+<text x="450.0" y="79" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman, Times, serif" font-size="22" font-weight="normal" fill="black">148,670 applications and 34 columns</text>
+<path d="M 450.0 108 V 129" stroke="black" stroke-width="1.8" fill="none"/>
+<path d="M 450.0 137 L 444.0 127 L 456.0 127 Z" fill="black"/>
+<rect x="26" y="141" width="848" height="120" fill="white" stroke="black" stroke-width="1.8"/>
+<text x="450.0" y="169" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman, Times, serif" font-size="26" font-weight="bold" fill="black">Data cleaning</text>
+<text x="450.0" y="204" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman, Times, serif" font-size="22" font-weight="normal" fill="black">Standardise column names and category labels</text>
+<text x="450.0" y="233" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman, Times, serif" font-size="22" font-weight="normal" fill="black">Check duplicates and validate records</text>
+<path d="M 450.0 262 V 283" stroke="black" stroke-width="1.8" fill="none"/>
+<path d="M 450.0 291 L 444.0 281 L 456.0 281 Z" fill="black"/>
+<rect x="26" y="295" width="848" height="91" fill="white" stroke="black" stroke-width="1.8"/>
+<text x="450.0" y="323" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman, Times, serif" font-size="26" font-weight="bold" fill="black">Exploratory data analysis</text>
+<text x="450.0" y="358" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman, Times, serif" font-size="22" font-weight="normal" fill="black">Examine missing values, outliers and feature relationships</text>
+<path d="M 450.0 387 V 408" stroke="black" stroke-width="1.8" fill="none"/>
+<path d="M 450.0 416 L 444.0 406 L 456.0 406 Z" fill="black"/>
+<rect x="26" y="420" width="848" height="120" fill="white" stroke="black" stroke-width="1.8"/>
+<text x="450.0" y="448" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman, Times, serif" font-size="26" font-weight="bold" fill="black">Feature selection and data split</text>
+<text x="450.0" y="483" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman, Times, serif" font-size="22" font-weight="normal" fill="black">Retain 22 predictors; use a stratified 80:20 split</text>
+<text x="450.0" y="512" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman, Times, serif" font-size="22" font-weight="normal" fill="black">80% development; 20% reserved for final evaluation</text>
+<path d="M 450.0 541 V 562" stroke="black" stroke-width="1.8" fill="none"/>
+<path d="M 450.0 570 L 444.0 560 L 456.0 560 Z" fill="black"/>
+<rect x="26" y="574" width="848" height="149" fill="white" stroke="black" stroke-width="1.8"/>
+<text x="450.0" y="602" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman, Times, serif" font-size="26" font-weight="bold" fill="black">Data preprocessing</text>
+<text x="450.0" y="637" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman, Times, serif" font-size="22" font-weight="normal" fill="black">Fill missing values, encode categories and scale numeric inputs</text>
+<text x="450.0" y="666" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman, Times, serif" font-size="22" font-weight="normal" fill="black">Use log income for Logistic Regression</text>
+<text x="450.0" y="695" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman, Times, serif" font-size="22" font-weight="normal" fill="black">Fit preprocessing within each training fold</text>
+<path d="M 450.0 724 V 745" stroke="black" stroke-width="1.8" fill="none"/>
+<path d="M 450.0 753 L 444.0 743 L 456.0 743 Z" fill="black"/>
+<rect x="26" y="757" width="848" height="120" fill="white" stroke="black" stroke-width="1.8"/>
+<text x="450.0" y="785" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman, Times, serif" font-size="26" font-weight="bold" fill="black">Base model training and tuning</text>
+<text x="450.0" y="820" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman, Times, serif" font-size="22" font-weight="normal" fill="black">Logistic Regression, Random Forest and XGBoost</text>
+<text x="450.0" y="849" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman, Times, serif" font-size="22" font-weight="normal" fill="black">Grid search with nested stratified cross-validation</text>
+<path d="M 450.0 878 V 899" stroke="black" stroke-width="1.8" fill="none"/>
+<path d="M 450.0 907 L 444.0 897 L 456.0 897 Z" fill="black"/>
+<rect x="26" y="911" width="848" height="120" fill="white" stroke="black" stroke-width="1.8"/>
+<text x="450.0" y="939" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman, Times, serif" font-size="26" font-weight="bold" fill="black">Ensemble comparison</text>
+<text x="450.0" y="974" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman, Times, serif" font-size="22" font-weight="normal" fill="black">Combine XGBoost and Random Forest</text>
+<text x="450.0" y="1003" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman, Times, serif" font-size="22" font-weight="normal" fill="black">Compare equal-weight soft voting and stacking</text>
+<path d="M 450.0 1032 V 1053" stroke="black" stroke-width="1.8" fill="none"/>
+<path d="M 450.0 1061 L 444.0 1051 L 456.0 1051 Z" fill="black"/>
+<rect x="26" y="1065" width="848" height="91" fill="white" stroke="black" stroke-width="1.8"/>
+<text x="450.0" y="1093" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman, Times, serif" font-size="26" font-weight="bold" fill="black">Decision threshold selection</text>
+<text x="450.0" y="1128" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman, Times, serif" font-size="22" font-weight="normal" fill="black">Select decision thresholds using development folds</text>
+<path d="M 450.0 1157 V 1178" stroke="black" stroke-width="1.8" fill="none"/>
+<path d="M 450.0 1186 L 444.0 1176 L 456.0 1176 Z" fill="black"/>
+<rect x="26" y="1190" width="848" height="120" fill="white" stroke="black" stroke-width="1.8"/>
+<text x="450.0" y="1218" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman, Times, serif" font-size="26" font-weight="bold" fill="black">Final evaluation and model selection</text>
+<text x="450.0" y="1253" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman, Times, serif" font-size="22" font-weight="normal" fill="black">Apply the fitted pipelines to the reserved data</text>
+<text x="450.0" y="1282" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman, Times, serif" font-size="22" font-weight="normal" fill="black">Selected model: XGBoost with F1 cutoff 0.2766</text>
+</svg>
